@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 {{ if .IsHome }}
-{{ printf "<!-- Last deployed: %s -->" (now.Format "Jan 2, 2006 @ 3:04pm") | safeHTML }}
+{{ printf "<!-- Last deployed on %s with Hugo version %s -->" (now.Format "Jan 2, 2006 @ 3:04pm") hugo.Version | safeHTML }}
 {{ end }}
 <html lang="en">
   <head>

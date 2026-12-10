@@ -2,7 +2,7 @@
 
 set -eu
 
-version=1.108.2
+version=1.109.0
 
 bindir=$( cd "${0%/*}" && pwd )
 targetbin=$( cd "$bindir"/.. && pwd )/target/bin
