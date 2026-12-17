@@ -1,11 +1,10 @@
 ---
-draft: true
 date: 2026-01-29 09:30:00
 tags:
   - Lego Print
 ---
 
-{{< grid "3col" >}}
+{{< grid "2col-stacked" >}}
 
 ![1](01.jpg)
 
