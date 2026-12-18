@@ -4,6 +4,8 @@ tags:
   - Lego Print
 ---
 
+Trying something new.
+
 {{< grid "2col-stacked" >}}
 
 ![1](01.jpg)
